@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Naveen Kumar V — Portfolio</title>
+  <meta name="description" content="Naveen Kumar V — NOC Engineer | Networking | CCNA" />
+  <style>
+    :root{
+      /* Hyundai blue + mild gold palette */
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --hyu-blue:#0057B8; /* primary */
+      --hyu-blue-2:#1573d9; /* lighter */
+      --mild-gold:#c9a76a; /* accent gold */
+      --muted:#6b7280;
+      --radius:12px;
+      --maxw:980px;
+      --pad:20px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,var(--bg),#eef4fb);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+    }
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:16px}
+    header{
+      display:flex;gap:16px;align-items:center;justify-content:space-between;
+      margin-bottom:18px;
+    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{
+      width:76px;height:76px;border-radius:14px;background:linear-gradient(135deg,var(--hyu-blue),var(--mild-gold));
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:22px;
+      box-shadow:0 8px 26px rgba(5,87,184,0.14);
+    }
+    h1{margin:0;font-size:20px}
+    p.lead{margin:4px 0 0;color:var(--muted);font-size:14px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:14px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card);padding:var(--pad);border-radius:var(--radius);box-shadow:0 8px 28px rgba(11,20,30,0.04)}
+    section h2{margin:0 0 12px;font-size:16px;color:var(--hyu-blue)}
+    .about p{color:var(--muted);line-height:1.6}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:linear-gradient(90deg,#f7fbff,#fff7ea);padding:8px 10px;border-radius:999px;font-size:13px;color:#07345a;border:1px solid rgba(5,87,184,0.06)}
+    .project{border-left:4px solid rgba(5,87,184,0.08);padding:12px 12px;margin-bottom:12px;border-radius:8px}
+    .project h3{margin:0;font-size:15px}
+    .project p{margin:6px 0 0;color:var(--muted);font-size:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--hyu-blue),var(--hyu-blue-2));color:white;text-decoration:none;font-weight:700;font-size:14px;box-shadow:0 8px 20px rgba(5,87,184,0.16)}
+    .btn-gold{display:inline-block;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--mild-gold),#e0c27e);color:#07203a;text-decoration:none;font-weight:700;font-size:13px}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    .contact-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+    .meta{font-size:13px;color:var(--muted)}
+    .section-title-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .small{font-size:13px;color:var(--muted)}
+    /* subtle gold accents */
+    .accent-gold{color:var(--mild-gold);font-weight:700}
+    .topbar{padding:10px;border-radius:10px;background:linear-gradient(90deg,rgba(5,87,184,0.06),rgba(201,167,106,0.03));display:flex;gap:12px;align-items:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">NV</div>
+        <div>
+          <h1>Naveen Kumar V <span class="small" style="font-weight:600;color:var(--muted);font-size:13px">• NOC Engineer</span></h1>
+          <p class="lead">CCNA • Routing & Switching • Preparing for Firewall roles</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card about" id="about">
+          <div class="section-title-row">
+            <h2>About</h2>
+            <span class="small">Bangalore, India</span>
+          </div>
+          <p>Hi — I'm Naveen. I work as a Network Operations Center (NOC) Engineer with 3 years of experience in ISP operations. I handle monitoring, incident response, routing and switching. I have completed CCNA and I'm actively studying firewall platforms like Palo Alto and Fortinet to move into security-focused roles.</p>
+        </section>
+
+        <section class="card" id="projects" style="margin-top:16px">
+          <div class="section-title-row">
+            <h2>Projects</h2>
+            <a class="small" href="#projects">View all</a>
+          </div>
+
+          <article class="project">
+            <h3>Network Monitoring Dashboard</h3>
+            <p>Lightweight status dashboard demonstrating ICMP and SNMP checks. <a href="#" class="small">Demo</a> • <a href="#" class="small">Code</a></p>
+          </article>
+
+          <article class="project">
+            <h3>GitHub Portfolio (This Site)</h3>
+            <p>Responsive single-file portfolio hosted on GitHub Pages — easy to update. <a href="#" class="small">Live</a> • <a href="#" class="small">Repo</a></p>
+          </article>
+
+          <article class="project">
+            <h3>Incident Response Runbook</h3>
+            <p>Practical checklist and playbooks for common NOC incidents and escalations.</p>
+          </article>
+        </section>
+
+        <section class="card" id="articles" style="margin-top:16px">
+          <h2>Articles & Notes</h2>
+          <p class="meta">Short posts where I save networking tips, command snippets, and study notes.</p>
+          <ul style="padding-left:18px;margin-top:8px;color:var(--muted)">
+            <li>How I debugged a BGP flap — quick checklist</li>
+            <li>Top 10 commands for Cisco routers</li>
+          </ul>
+        </section>
+      </main>
+
+      <aside>
+        <section class="card topbar">
+          <div style="flex:1">
+            <div style="font-size:13px;color:#07345a;font-weight:700">Open to roles</div>
+            <div class="small" style="margin-top:6px;color:var(--muted)">Firewall roles | Security NOC | Remote considered</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+            <a class="btn" href="#contact">Contact</a>
+            <a class="btn-gold" href="#projects">View Projects</a>
+          </div>
+        </section>
+
+        <section class="card" id="skills" style="margin-top:16px">
+          <h2>Skills</h2>
+          <div class="skills" style="margin-top:8px">
+            <div class="chip">Routing & Switching</div>
+            <div class="chip">BGP / OSPF</div>
+            <div class="chip">Monitoring (Zabbix)</div>
+            <div class="chip">CCNA</div>
+            <div class="chip">Linux basics</div>
+            <div class="chip">Firewall concepts</div>
+            <div class="chip">Troubleshooting</div>
+          </div>
+        </section>
+
+        <section class="card" id="experience" style="margin-top:16px">
+          <h2>Experience</h2>
+          <div style="margin-top:8px">
+            <strong>Network Operations Center Engineer</strong>
+            <div class="small">Bell Tele Services — 3 years</div>
+            <p class="meta" style="margin-top:8px">Handled monitoring, ticketing, incident response and escalations. Coordinated with multiple teams to restore services during outages and managed post-incident reports.</p>
+          </div>
+        </section>
+
+        <section class="card" id="contact" style="margin-top:16px">
+          <h2>Contact</h2>
+          <ul class="contact-list" style="margin-top:8px">
+            <li><strong>Email</strong><div class="meta">youremail@example.com</div></li>
+            <li><strong>GitHub</strong><div class="meta">github.com/yourusername</div></li>
+            <li><strong>LinkedIn</strong><div class="meta">linkedin.com/in/yourprofile</div></li>
+          </ul>
+          <div style="margin-top:12px"><a class="btn" href="mailto:youremail@example.com">Email Me</a></div>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="card" style="display:inline-block;margin-top:18px;">
+        <div style="padding:12px 18px;border-radius:10px;background:linear-gradient(90deg,#ffffff,#f6fbff);">
+          <div style="font-size:14px">Want text or project links updated? Share details and I'll update this file for you.</div>
+        </div>
+      </div>
+      <div style="margin-top:12px">© <span id="year"></span> Naveen Kumar V</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
